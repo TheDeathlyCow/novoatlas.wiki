@@ -14,7 +14,28 @@ The easiest way to create a NovoAtlas dimension is to copy an Avila example back
 
 You can of course, create or modify a NovoAtlas by yourself too. This is mainly done through the new datapack registry `novoatlas/map_info`. The full format of map info objects can be found in [below](#Map-Info-Format) The height map and biome map images have separate registries, `novoatlas/heightmap` and `novoatlas/biome_map` respectively. 
 
-Once you have your map info, you will need to create or modify a dimension. The actual generation of the map is done with a custom chunk generator and custom biome source. 
+Once you have your map info, you will need to create or modify a dimension. The actual generation of the map is done with a custom chunk generator and custom biome source. The format of these objects are as below:
+
+```json
+{
+    "type": "minecraft:overworld",
+    "generator": {
+        "type": "novoatlas:image_map",
+        "map_info": "avila-example:avila",
+        "settings": "minecraft:overworld",
+        "underground_density_function": "novoatlas:caves",
+        "biome_source": {
+            "type": "novoatlas:color_map",
+            "map_info": "avila-example:avila",
+            "default_biome": "minecraft:the_void"
+        }
+    }
+}
+```
 
 
 ## Map Info Format
+
+## Integration with Terrablender
+
+## Advanced: Custom Density Functions
