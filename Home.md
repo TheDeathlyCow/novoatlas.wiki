@@ -6,7 +6,7 @@ See the [[Getting Started]] to get configuring.
 
 ## Player Support
 
-If you're having trouble with the mod, you can join [my Discord](https://discord.thedeathlycow.com) and make a post in the `#help-and-support` forum. For help with the _original_ Atlas mod, join [itmiir's Discord](https://discord.gg/6p27K23zSa)
+If you're having trouble with the mod, you can join [my Discord](https://discord.thedeathlycow.com) and make a post in the `#help-and-support` forum. For help with the _original_ Atlas mod, join [itmiir's Discord](https://discord.gg/6p27K23zSa).
 
 ## Minecraft Version Support
 
