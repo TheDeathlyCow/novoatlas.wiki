@@ -18,7 +18,8 @@ Once you have your map info, you will need to create or modify a dimension. The 
 
 ### Examples
 
-A custom dimension definition:
+<details>
+<summary>A custom dimension definition</summary>
 ```json
 {
     "type": "minecraft:overworld",
@@ -36,8 +37,11 @@ A custom dimension definition:
     }
 }
 ```
+</details>
 
-Referenced map info definition:
+<details>
+<summary>Map info definition</summary>
+
 ```json
 {
     "starting_y": 6,
@@ -59,4 +63,7 @@ Referenced map info definition:
     }
 }
 ```
+
+</details>
+
 ## Advanced: Custom Density Functions
