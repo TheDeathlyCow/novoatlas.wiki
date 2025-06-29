@@ -67,5 +67,3 @@ Once you have your map info, you will need to create or modify a dimension. The 
 ```
 
 </details>
-
-## Advanced: Custom Density Functions
