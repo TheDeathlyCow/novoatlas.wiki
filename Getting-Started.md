@@ -38,7 +38,7 @@ A custom dimension definition:
 ```
 
 Referenced map info definition:
-```json5
+```json
 {
     "starting_y": 6,
     "horizontal_scale": 1,
@@ -55,7 +55,6 @@ Referenced map info definition:
                 "biome": "minecraft:beach",
                 "color": "#C4B058"
             }
-            // etc
         ]
     }
 }
