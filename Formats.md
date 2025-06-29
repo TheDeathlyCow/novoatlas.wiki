@@ -53,4 +53,9 @@ This page documents the exact formats of each of the new datapack registries and
 
 ### Biome Color Provider Format
 
-
+- `{}`: The root tag. 
+  - `"` **map**: The resource location of the biome map to use, must be a black and white `.png` image in the registry `novoatlas/biome_map`.
+  - `[]` **biomes**: A list that maps colors in the biome map image to actual biomes. Each color may ONLY APPEAR ONCE in this list! List entries are of the following format:
+    - `{}`: The root tag.
+      - `"` **biome**: The resource location of the biome this color maps to. 
+      - `I` `"`: An 8-bit RGB color value, may be either an integer or a string. If an unquoted integer, then must be a decimal representation of the RGB color value. If a quoted string, then it must be a `#`-prefixed RGB color hex code. More formally, that means a string must be of the form `#XXXXXX` where `X` is a hexadecimal digit. 
