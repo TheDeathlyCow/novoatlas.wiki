@@ -16,7 +16,7 @@ You can of course, create or modify a NovoAtlas by yourself too. This is mainly 
 
 Once you have your map info, you will need to create or modify a dimension. The actual generation of the map is done with a custom chunk generator and custom biome source. The format of these objects can be found on the [[formats page|Formats]].
 
-### Examples
+## Examples
 
 <details>
 <summary>A custom dimension definition</summary>
