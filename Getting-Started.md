@@ -14,6 +14,13 @@ The easiest way to create a NovoAtlas datapack is to copy an Avila example back 
 > [!NOTE]
 > All of the example datapacks use the custom dimension `avila-example:avila` for the world. To go to this dimension once you've created a world, enable cheats and use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
 
+### Some Tips
+
+- When you're drawing the biomes, it may be helpful to be able to see the heightmap as a contour map. You can emulate this in your preferred photo editor by selecting a black pixel and then using "select by colour" with varying thresholds to get varying contour lines of your map.
+- Your map will be centered at `(0, 0)`. Up in the image is north. If your map is an uneven number of pixels, the last pixel on the south and/or east side will be cut off.
+- If `starting_y` in your dimension is less than your dimension's `min_y`, you can create areas of void. use this to create non-rectangular maps!
+- Anything outside of the world will be void, but certain hardcoded structures may still spawn, depending on what features are in your default biome.
+
 ## Modifying a NovoAtlas Dimension
 
 > [!IMPORTANT]
