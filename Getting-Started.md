@@ -3,9 +3,9 @@
 ## How to Create a NovoAtlas Dimension
 
 1. Create or find a grayscale height map. To create maps, I would highly recommend using [WorldPainter](https://www.worldpainter.net/), as it is purpose-built for Minecraft map making and has an option to export a height map. You can also get heightmaps of Earth from a variety websites, here's a few that I've found (though not tested with NovoAtlas):
-  * https://tangrams.github.io/heightmapper/
-  * https://visibleearth.nasa.gov/images/73934/topography
-  * https://heightmap.skydark.pl/ (Requires a Mapbox API key)
+    * https://tangrams.github.io/heightmapper/
+    * https://visibleearth.nasa.gov/images/73934/topography
+    * https://heightmap.skydark.pl/ (Requires a Mapbox API key)
 2. Create a copy of the map and paint over it with whatever colours you like. each colour corresponds to a different biome. do not mix or blend the colours. Save this image with 8-bit RGBA encoding. 
 3. Create a datapack and add these images to it, you can either copy the example datapack or make one from scratch yourself.
 
