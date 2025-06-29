@@ -2,7 +2,14 @@
 
 ## How to Create a NovoAtlas Dimension
 
-The easiest way to create a NovoAtlas dimension is to copy an Avila example back from this repo's [releases page](https://www.github.com/TheDeathlyCow/novoatlas/releases) and replace the height and biome maps with your own. Remember that the height map and biome map images must all have *exactly* the same dimensions, using images with varying dimensions is not supported and will probably result in strange behaviour. 
+1. Create or find a grayscale height map. To create maps, I would highly recommend using [WorldPainter](https://www.worldpainter.net/), as it is purpose-built for Minecraft map making and has an option to export a height map. You can also get heightmaps of Earth from a variety websites, here's a few that I've found (though not tested with NovoAtlas):
+  * https://tangrams.github.io/heightmapper/
+  * https://visibleearth.nasa.gov/images/73934/topography
+  * https://heightmap.skydark.pl/ (Requires a Mapbox API key)
+2. Create a copy of the map and paint over it with whatever colours you like. each colour corresponds to a different biome. do not mix or blend the colours. Save this image with 8-bit RGBA encoding. 
+3. Create a datapack and add these images to it, you can either copy the example datapack or make one from scratch yourself.
+
+The easiest way to create a NovoAtlas datapack is to copy an Avila example back from this repo's [releases page](https://www.github.com/TheDeathlyCow/novoatlas/releases) and replace the height and biome maps with your own. Remember that the height map and biome map images must all have *exactly* the same dimensions, using images with varying dimensions is not supported and will probably result in strange behaviour. 
 
 > [!NOTE]
 > All of the example datapacks use the custom dimension `avila-example:avila` for the world. To go to this dimension once you've created a world, enable cheats and use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
