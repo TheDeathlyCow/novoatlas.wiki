@@ -14,7 +14,7 @@ The easiest way to create a NovoAtlas dimension is to copy an Avila example back
 
 You can of course, create or modify a NovoAtlas by yourself too. This is mainly done through the new datapack registry `novoatlas/map_info`. The full format of map info objects can be found in [below](#Map-Info-Format) The height map and biome map images have separate registries, `novoatlas/heightmap` and `novoatlas/biome_map` respectively. 
 
-Once you have your map info, you will need to create or modify a dimension. The actual generation of the map is done with a custom chunk generator and custom biome source. The format of these objects are as below:
+Once you have your map info, you will need to create or modify a dimension. The actual generation of the map is done with a custom chunk generator and custom biome source. The format of these objects are as below.
 
 ### Image Map Chunk Generator
 - `{}` **generator**: The parent tag in a custom dimension. 
@@ -31,6 +31,10 @@ Once you have your map info, you will need to create or modify a dimension. The 
   - `"` **map_info**: A resource location of the map info object to use (should almost always be the same as the generator).
   - `"` `{}` **default_biome**: The biome to use when outside the bounds of the map.  
 
+### Extra Information
+
+- Dimension definition (vanilla generator and biome source formats): https://minecraft.wiki/w/Dimension_definition
+- Noise settings definition: https://minecraft.wiki/w/Noise_settings
 
 ## Map Info Format
 
