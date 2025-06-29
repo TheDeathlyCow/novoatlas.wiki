@@ -20,6 +20,7 @@ Once you have your map info, you will need to create or modify a dimension. The 
 
 <details>
 <summary>A custom dimension definition</summary>
+
 ```json
 {
     "type": "minecraft:overworld",
@@ -37,6 +38,7 @@ Once you have your map info, you will need to create or modify a dimension. The 
     }
 }
 ```
+
 </details>
 
 <details>
