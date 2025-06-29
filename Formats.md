@@ -13,7 +13,9 @@ This page documents the exact formats of each of the new datapack registries and
   - `{}` **biome_source**: The biome source to use. Can be any biome source, but using the color map biome source (format below) is highly recommended.
   - `T/F` **enable_carvers**: Optional boolean, defaults to `true`. A simple toggle for whether to disable *all* carvers (the old type of caves).
 
-**Implementation Detail**: NovoAtlas will replace the `final_density` and `initial_density_without_jaggedness` density functions in the provided noise settings' noise router with its own density functions that read from the heightmap to determine noise values. The `initial_density_without_jaggedness` will be fully replaced, and the `final_density` will use the minimum density value of the heightmap + the original final density function. As of writing, there is currently no way to get around this; if this causes problems for you, then feel free to [raise an issue](https://github.com/TheDeathlyCow/novoatlas/issues) so that I know it's worth spending time to fix. 
+> **Implementation Detail**: NovoAtlas will replace the `final_density` and `initial_density_without_jaggedness` density functions in the provided noise settings' noise router with its own density functions that read from the heightmap to determine noise values. The `initial_density_without_jaggedness` will be fully replaced, and the `final_density` will use the minimum density value of the heightmap and the original final density function. 
+
+> As of writing, there is currently no way to get around this; if this causes problems for you, then feel free to [raise an issue](https://github.com/TheDeathlyCow/novoatlas/issues) so that I know it's worth spending time to fix. 
 
 ### Color Map Biome Source
 - `{}` **biome_source**: The parent tag in the novoatlas chunk generator. 
