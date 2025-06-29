@@ -13,9 +13,8 @@ This page documents the exact formats of each of the new datapack registries and
   - `{}` **biome_source**: The biome source to use. Can be any biome source, but using the color map biome source (format below) is highly recommended.
   - `T/F` **enable_carvers**: Optional boolean, defaults to `true`. A simple toggle for whether to disable *all* carvers (the old type of caves).
 
-> **Implementation Detail:** NovoAtlas will replace the `final_density` and `initial_density_without_jaggedness` density functions in the provided noise settings' noise router with its own density functions that read from the heightmap to determine noise values. The `initial_density_without_jaggedness` will be fully replaced, and the `final_density` will use the minimum density value of the heightmap and the original final density function. 
-
-> As of writing, there is currently no way to get around this; if this causes problems for you, then feel free to [raise an issue](https://github.com/TheDeathlyCow/novoatlas/issues) so that I know it's worth spending time to fix. 
+> [!NOTE]
+> NovoAtlas will replace the `final_density` and `initial_density_without_jaggedness` density functions in the provided noise settings' noise router with its own density functions that read from the heightmap to determine noise values. The `initial_density_without_jaggedness` will be fully replaced, and the `final_density` will use the minimum density value of the heightmap and the original final density function. As of writing, there is currently no way to get around this; if this causes problems for you, then feel free to [raise an issue](https://github.com/TheDeathlyCow/novoatlas/issues) so that I know it's worth spending time to fix. 
 
 ### Color Map Biome Source
 - `{}` **biome_source**: The parent tag in the novoatlas chunk generator. 
@@ -29,3 +28,29 @@ This page documents the exact formats of each of the new datapack registries and
 - Noise settings definition: https://minecraft.wiki/w/Noise_settings
 
 ## Map Info Format
+
+- `{}`: The root tag.
+  - `"` **height_map**: The resource location of the height map to use, must be a black and white `.png` image in the registry `novoatlas/heightmap`. 
+  - `I` **starting_y**: Tells the game how high the lowest block in the heightmap should be. I.e., the elevation that a black pixel on the heightmap represents in-game.
+  - `{}` **surface_biomes**: A biome color provider containing information about the surface biomes. See below for format.
+  - `{}` **cave_biomes**: An optional compound containing information about the cave biomes. If left empty, no cave biomes will generate.
+    - `[]` **layers**: A list of biome layer entries that describes what cave biomes to generate (roughly) at each y-level. See below for format.
+  - `I` **surface_range**: Optional integer, defaults to `16`. The depth below the surface of the heightmap that cave biomes should begin spawning, if any cave biomes are specified.
+
+> [!NOTE]
+> The cave biomes layers list will only use the first entry in this list to match a given y value.
+
+### Biome Layer Entry format
+
+- `{}`: The root tag.
+  - `{}` **y_range**: The range at which to place this layer.
+    - `I` **min**: Optional integer, the minimum y-range to place this layer at. Must be strictly less than **max**.
+    - `I` **max**: Optional integer, the maximum y-range to place this layer at. 
+  - `{}` **biomes**: A biome color provider containing information about this layer's biomes. See below for format.
+
+> [!TIP]
+> Having a layer in place the special biome type `novoatlas:surface_biome` will cause the generator to place the surface biome at that (x, z) position in the layer. 
+
+### Biome Color Provider Format
+
+
