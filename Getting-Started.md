@@ -18,7 +18,7 @@
 - Anything outside of the world will be void, but some structures may still spawn, either as spill-over from generating on the edge of the world, or as part of the normal features of your default biome.
 
 > [!NOTE]
-> All of the example datapacks use the custom dimension `avila-example:avila` for the world. To go to this dimension once you've created a world, enable cheats and use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
+> All of the example datapacks use the custom dimension `avila-example:avila` for the custom world. To go to this dimension once you've created a world, enable cheats and use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
 
 ## Modifying a NovoAtlas Dimension
 
