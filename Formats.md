@@ -49,7 +49,7 @@ This page documents the exact formats of each of the new datapack registries and
   - `{}` **biomes**: A biome color provider containing information about this layer's biomes. See below for format.
 
 > [!TIP]
-> Having a layer in place the special biome type `novoatlas:surface_biome` will cause the generator to place the surface biome at that (x, z) position in the layer. 
+> Having a layer use the special biome type `novoatlas:surface_biome` in its color provider will cause the generator to place the surface biome at that (x, z) position in the layer. 
 
 ### Biome Color Provider Format
 
