@@ -16,6 +16,48 @@ You can of course, create or modify a NovoAtlas by yourself too. This is mainly 
 
 Once you have your map info, you will need to create or modify a dimension. The actual generation of the map is done with a custom chunk generator and custom biome source. The format of these objects can be found on the [[formats page|Formats]].
 
+### Examples
 
+A custom dimension definition:
+```json
+{
+    "type": "minecraft:overworld",
+    "generator": {
+        "type": "novoatlas:image_map",
+        "map_info": "avila-example:avila",
+        "settings": "minecraft:overworld",
+        "underground_density_function": "novoatlas:caves",
+        "enable_carvers": true,
+        "biome_source": {
+            "type": "novoatlas:color_map",
+            "map_info": "avila-example:avila",
+            "default_biome": "minecraft:the_void"
+        }
+    }
+}
+```
 
+Referenced map info definition:
+```json5
+{
+    "starting_y": 6,
+    "horizontal_scale": 1,
+    "vertical_scale": 1,
+    "height_map": "avila-example:avila",
+    "surface_biomes": {
+        "map": "avila-example:avila",
+        "biomes": [
+            {
+                "biome": "minecraft:plains",
+                "color": "#6D923D"
+            },
+            {
+                "biome": "minecraft:beach",
+                "color": "#C4B058"
+            }
+            // etc
+        ]
+    }
+}
+```
 ## Advanced: Custom Density Functions
