@@ -2,18 +2,18 @@
 
 ## How to Create a NovoAtlas Dimension
 
-1. Create or find a grayscale `.png` height map. To create maps, I would highly recommend using [WorldPainter](https://www.worldpainter.net/), as it is purpose-built for Minecraft map making and has an option to export a height map. You can also get heightmaps of Earth from a variety websites, here's a few that I've found (though not tested with NovoAtlas):
+1. Create or find a grayscale `.png` height map. To create maps, I would highly recommend using [WorldPainter](https://www.worldpainter.net/), as it is purpose-built for Minecraft map making and has an option to export a height map. You can also get heightmaps of Earth from a variety of websites, here's a few that I've found (though not tested with NovoAtlas):
     * https://tangrams.github.io/heightmapper/
     * https://visibleearth.nasa.gov/images/73934/topography
     * https://heightmap.skydark.pl/ (Requires a Mapbox API key)
-2. Create a copy of the map and paint over it with whatever colours you like. each colour corresponds to a different biome. do not mix or blend the colours. Save this image as a `.png` with 8-bit RGBA encoding. 
+2. Create a copy of the map and paint over it with whatever colours you like. Each colour corresponds to a different biome. Do not mix or blend the colours. Save this image as a `.png` with 8-bit RGBA encoding. For cave biomes, you can create separate maps for each "layer" of the world.
 3. Create a datapack and add these images to it, you can either copy the example datapack or make one from scratch yourself.
 
 ### Some Tips
 
 - The easiest way to create a NovoAtlas datapack is to copy an Avila example back from this repo's [releases page](https://www.github.com/TheDeathlyCow/novoatlas/releases) and replace the height and biome maps with your own. Remember that the height map and biome map images must all have *exactly* the same dimensions, using images with varying dimensions is not supported and will probably result in strange behaviour. 
 - When you're drawing the biomes, it may be helpful to be able to see the heightmap as a contour map. You can emulate this in your preferred photo editor by selecting a black pixel and then using "select by colour" with varying thresholds to get varying contour lines of your map.
-- Your map will be centered at `(0, 0)`. Up in the image is north. If your map is an uneven number of pixels, the last pixel on the south and/or east side will be cut off.
+- Your map will be centred at `(0, 0)`. Up in the image is north. If your map is an uneven number of pixels, the last pixel on the south and/or east side will be cut off.
 - If `starting_y` in your dimension is less than your dimension's `min_y`, you can create areas of void. Use this to create non-rectangular maps!
 - Anything outside of the world will be void, but some structures may still spawn, either as spill-over from generating on the edge of the world, or as part of the normal features of your default biome.
 
