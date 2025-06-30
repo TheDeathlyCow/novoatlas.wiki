@@ -27,6 +27,5 @@ Quick version support reference:
 | 1.20-1.20.1       | :warning: Available (Original Atlas Mod only)          |
 | 1.19.4            | :x: Unsupported                                        |
 | 1.19.3            | :warning: Available (Original Atlas Mod only)          |
-| 1.19.2            | :warning: Available (Original Atlas Mod only)          |
-| 1.19-1.19.1       | :warning: Available (Original Atlas Mod only)          |
+| 1.19-1.19.2       | :warning: Available (Original Atlas Mod only)          |
 | 1.18.x and older  | :x: Unsupported                                        |
