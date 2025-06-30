@@ -23,7 +23,7 @@ Quick version support reference:
 | 1.21.1            | :x: Support Planned                                    |
 | 1.20.5-6          | :x: Unsupported                                        |
 | 1.20.3-4          | :x: Unsupported                                        |
-| 1.20.2            | :warning: Unsupported                                  |
+| 1.20.2            | :x: Unsupported                                        |
 | 1.20-1.20.1       | :warning: Available (Original Atlas Mod only)          |
 | 1.19.4            | :x: Unsupported                                        |
 | 1.19.3            | :warning: Available (Original Atlas Mod only)          |
