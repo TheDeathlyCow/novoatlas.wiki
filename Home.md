@@ -20,7 +20,7 @@ Quick version support reference:
 | 1.21.5            | :white_check_mark: Supported (Current primary version) |
 | 1.21.4            | :warning: Available                                    |
 | 1.21.2-3          | :warning: Available (Fabric only)                      |
-| 1.21.1            | :x: Support Planned                                    |
+| 1.21.1            | :white_check_mark: Supported                           |
 | 1.20.5-6          | :x: Unsupported                                        |
 | 1.20.3-4          | :x: Unsupported                                        |
 | 1.20.2            | :x: Unsupported                                        |
