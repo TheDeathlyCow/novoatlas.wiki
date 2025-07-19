@@ -16,7 +16,7 @@ Quick version support reference:
 
 | Minecraft Version | Support Status                                         |
 | ----------------- | ------------------------------------------------------ |
-| 1.21.6            | :white_check_mark: Supported                           |
+| 1.21.6-8          | :white_check_mark: Supported                           |
 | 1.21.5            | :white_check_mark: Supported (Current primary version) |
 | 1.21.4            | :warning: Available                                    |
 | 1.21.2-3          | :warning: Available (Fabric only)                      |
