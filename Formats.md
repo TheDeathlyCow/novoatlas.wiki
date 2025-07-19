@@ -36,6 +36,8 @@ This page documents the exact formats of each of the new datapack registries and
   - `{}` **cave_biomes**: An optional compound containing information about the cave biomes. If left empty, no cave biomes will generate.
     - `[]` **layers**: A list of biome layer entries that describes what cave biomes to generate (roughly) at each y-level. See below for format.
   - `I` **surface_range**: Optional integer, defaults to `16`. The depth below the surface of the heightmap that cave biomes should begin spawning, if any cave biomes are specified.
+  - `{}` **scaling**: A scale configuration compound
+    - `F` **vertical_scale**: An optional positive float that multiplies the heightmap values. Useful for 16-bits-per-color images.
 
 > [!NOTE]
 > The cave biomes layers list will only use the first entry in this list to match a given y value.
