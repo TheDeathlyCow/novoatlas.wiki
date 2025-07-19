@@ -16,6 +16,7 @@
 - Your map will be centred at `(0, 0)`. Up in the image is north. If your map is an uneven number of pixels, the last pixel on the south and/or east side will be cut off.
 - If `starting_y` in your dimension is less than your dimension's `min_y`, you can create areas of void. Use this to create non-rectangular maps!
 - Anything outside of the world will be void, but some structures may still spawn, either as spill-over from generating on the edge of the world, or as part of the normal features of your default biome.
+- If you use 16-bit-per-color heightmap images to allow for heightmap values outside the 256 block range (like [this one](https://www.moddb.com/addons/map-of-middle-earth-textures)), and you are getting a flat world at y=320, try using the [[vertical scale option in the map info format|Formats]] to reduce the final heights of the map to more sensible Minecraft values. For that example map, a vertical scale of `320 / 65535 = 0.004882887` works well.
 
 > [!NOTE]
 > All of the example datapacks use the custom dimension `avila-example:avila` for the custom world. To go to this dimension once you've created a world, ensure that commands are enabled and then use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
