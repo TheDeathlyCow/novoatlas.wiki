@@ -24,8 +24,11 @@ Quick version support reference:
 | 1.20.5-6          | :x: Unsupported                                        |
 | 1.20.3-4          | :x: Unsupported                                        |
 | 1.20.2            | :x: Unsupported                                        |
-| 1.20-1.20.1       | :warning: Available (Original Atlas Mod only)          |
+| 1.20-1.20.1       | :warning: Available^1                                  |
 | 1.19.4            | :x: Unsupported                                        |
 | 1.19.3            | :warning: Available (Original Atlas Mod only)          |
 | 1.19-1.19.2       | :warning: Available (Original Atlas Mod only)          |
 | 1.18.x and older  | :x: Unsupported                                        |
+
+
+[^1] I do not have time or capacity to develop new features or fix issues for 1.20.1 myself; this version is only supported by community contribution. If you want a feature or fix backported, please submit a PR on GitHub (or create a fork). You can also get 1.20.1 versions of the original Atlas mod.
