@@ -63,7 +63,11 @@ Once you have your map info, you will need to create or modify a dimension. The 
     "starting_y": 6,
     "height_map": "avila-example:avila",
     "scaling": {
-        "vertical_scale": 1.0
+        "vertical_scale": 1.0,
+        "horizontal_scale": {
+            "value": 1.0,
+            "interpolation": "nearest_neighbor"
+        }
     },
     "surface_biomes": {
         "map": "avila-example:avila",
