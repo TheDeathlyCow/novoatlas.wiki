@@ -61,9 +61,10 @@ Once you have your map info, you will need to create or modify a dimension. The 
 ```json
 {
     "starting_y": 6,
-    "horizontal_scale": 1,
-    "vertical_scale": 1,
     "height_map": "avila-example:avila",
+    "scaling": {
+        "vertical_scale": 1.0
+    },
     "surface_biomes": {
         "map": "avila-example:avila",
         "biomes": [
