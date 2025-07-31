@@ -43,8 +43,6 @@ This page documents the exact formats of each of the new datapack registries and
       - `F` **value**: A positive float that multiplies the size of the map.
       - `"` **interpolation**: The interpolation strategy, to allow for smooth blending between pixel values. Must be one of `nearest_neighbor`, `bilinear`, or `bicubic`.
 
-
-
 > [!NOTE]
 > The cave biomes layers list will only use the first entry in this list to match a given y value.
 
@@ -66,4 +64,4 @@ This page documents the exact formats of each of the new datapack registries and
   - `[]` **biomes**: A list that maps colors in the biome map image to actual biomes. Each color may ONLY APPEAR ONCE in this list! List entries are of the following format:
     - `{}`: The root tag.
       - `"` **biome**: The resource location of the biome this color maps to. 
-      - `I` `"`: An 8-bit RGB color value, may be either an integer or a string. If an unquoted integer, then must be a decimal representation of the RGB color value. If a quoted string, then it must be a `#`-prefixed RGB color hex code. More formally, this string must match the regular expression `^#[0-9a-fA-F]{6}$`. That means a string must be of the form `#XXXXXX` where `X` is a hexadecimal digit.
+      - `I` `"`: An 8-bit RGB color value, may be either an integer or a string. If an unquoted integer, then must be a decimal representation of the RGB color value. If a quoted string, then it must be a `#`-prefixed RGB color hex code. More formally, this string must match the regular expression `#[0-9a-fA-F]{6}`. That means a string must be of the form `#XXXXXX` where `X` is a hexadecimal digit.
