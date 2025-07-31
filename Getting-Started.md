@@ -2,14 +2,16 @@
 
 ## How to Create a NovoAtlas Dimension
 
-1. Create or find a grayscale `.png` height map. To create maps, I would highly recommend using [WorldPainter](https://www.worldpainter.net/), as it is purpose-built for Minecraft map making and has an option to export a height map. You can also get heightmaps of Earth from a variety of websites, here's a few that I've found (though not tested with NovoAtlas):
+1. Create or find a grayscale image height map in one of the supported formats[^1]. To create maps, I would highly recommend using [WorldPainter](https://www.worldpainter.net/), as it is purpose-built for Minecraft map making and has an option to export a height map. You can also get heightmaps of Earth from a variety of websites, here's a few that I've found (though not tested with NovoAtlas):
     * https://tangrams.github.io/heightmapper/
     * https://visibleearth.nasa.gov/images/73934/topography
     * https://heightmap.skydark.pl/ (Requires a Mapbox API key)
 2. Create a copy of the map and paint over it with whatever colours you like. Each colour corresponds to a different biome. Do not mix or blend the colours. Save this image as one of the supported formats[^1] with 8-bit RGBA encoding. For cave biomes, you can create separate maps for each "layer" of the world.
 3. Create a datapack and add these images to it, you can either copy the example datapack or make one from scratch yourself.
 
-[^1]: Supported formats include: `.jpg`, `.tif`, `.tiff`, `.wbp`, `.bmp`, `.gif`, `.png`, `.jpeg`, `.wbmp`, and `.webp`. Some of these formats support lossy compression, however I strongly recommend against utilizing this feature, especially for biome maps. Using lossy compression will result in loss of detail and incorrect biome placement (particularly around biome boundaries).
+---
+
+[^1]: Supported formats include: `.jpg`, `.tif`, `.tiff`, `.wbp`, `.bmp`, `.gif`, `.png`, `.jpeg`, `.wbmp`, and `.webp`. Some of these formats support lossy compression, however I strongly recommend against utilising this feature, especially for biome maps. Using lossy compression will result in loss of detail and incorrect biome placement (particularly around biome boundaries).
 
 ### Some Tips
 
