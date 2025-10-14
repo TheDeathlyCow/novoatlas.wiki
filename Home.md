@@ -16,7 +16,7 @@ Quick version support reference:
 
 | Minecraft Version | Support Status                                         |
 | ----------------- | ------------------------------------------------------ |
-| 1.21.9            | :white_check_mark: Supported                           |
+| 1.21.9-10         | :white_check_mark: Supported                           |
 | 1.21.6-8          | :warning: Available                                    |
 | 1.21.5            | :warning: Available                                    |
 | 1.21.4            | :warning: Available                                    |
