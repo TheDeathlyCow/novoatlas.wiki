@@ -24,7 +24,7 @@
 - When creating large maps, you can use the `horizontal_scale` option to increase the size of the world from smaller images, which will save RAM and disk space. The default interpolation strategy will produce rather blocky results, but you can also try using bilinear or bicubic interpolation. From my testing, the default strategy works well for horizontal scales from 0-2, bilinear works well for scales from 2-5, and bicubic works well for scales over 5. However, do note that bilinear and bicubic require more compute power to run, and bicubic in particular might have some problems with overshooting in steep terrain.  
 - To allow for lakes and rivers at varying heights from sea level, use the `fluid_height_map` option of the map info. This is a separate map to your regular terrain that tells the game what level to generate the dimension's default fluid at (normally water). If two different fluid levels meet and there is not land to separate them, then the game will try to generate barriers between them, like aquifers do. _This option is only available in mod version 1.4+._
 
-> [!NOTE]
+> [!IMPORTANT]
 > All of the example datapacks use the custom dimension `avila-example:avila` for the custom world. To go to this dimension once you've created a world, ensure that commands are enabled and then use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
 
 ## Modifying a NovoAtlas Dimension
