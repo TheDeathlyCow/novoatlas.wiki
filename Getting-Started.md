@@ -15,6 +15,9 @@
 
 ### Some Tips
 
+> [!IMPORTANT]
+> All of the example datapacks use the custom dimension `avila-example:avila` for the custom world. To go to this dimension once you've created a world, ensure that commands are enabled and then use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
+
 - The easiest way to create a NovoAtlas datapack is to copy an Avila example back from this repo's [releases page](https://www.github.com/TheDeathlyCow/novoatlas/releases) and replace the height and biome maps with your own. Remember that the height map and biome map images must all have *exactly* the same dimensions, using images with varying dimensions is not supported and will probably result in strange behaviour. 
 - When you're drawing the biomes, it may be helpful to be able to see the heightmap as a contour map. You can emulate this in your preferred photo editor by selecting a black pixel and then using "select by colour" with varying thresholds to get varying contour lines of your map.
 - Your map will be centred at `(0, 0)`. Up in the image is north. If your map is an uneven number of pixels, the last pixel on the south and/or east side will be cut off.
@@ -23,9 +26,6 @@
 - If you use 16-bit-per-color heightmap images to allow for heightmap values outside the 256 block range (like [this one](https://www.moddb.com/addons/map-of-middle-earth-textures)), and you are getting a flat world at y=320, try using the [[vertical scale option in the map info format|Formats]] to reduce the final heights of the map to more sensible Minecraft values. For that example map, a vertical scale of `320 / 65535 = 0.004882887` works well.
 - When creating large maps, you can use the `horizontal_scale` option to increase the size of the world from smaller images, which will save RAM and disk space. The default interpolation strategy will produce rather blocky results, but you can also try using bilinear or bicubic interpolation. From my testing, the default strategy works well for horizontal scales from 0-2, bilinear works well for scales from 2-5, and bicubic works well for scales over 5. However, do note that bilinear and bicubic require more compute power to run, and bicubic in particular might have some problems with overshooting in steep terrain.  
 - To allow for lakes and rivers at varying heights from sea level, use the `fluid_height_map` option of the map info. This is a separate map to your regular terrain that tells the game what level to generate the dimension's default fluid at (normally water). If two different fluid levels meet and there is not land to separate them, then the game will try to generate barriers between them, like aquifers do. _This option is only available in mod version 1.4+._
-
-> [!IMPORTANT]
-> All of the example datapacks use the custom dimension `avila-example:avila` for the custom world. To go to this dimension once you've created a world, ensure that commands are enabled and then use the command `/execute in avila-example:avila run tp @s ~ ~ ~` teleport there!  
 
 ## Modifying a NovoAtlas Dimension
 
