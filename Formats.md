@@ -108,4 +108,4 @@ NovoAtlas provides a registry for interpolation types. Third-party mods can regi
 
 - `{}` **horizontal_scale**: The root tag.
   - `"` **interpolation**: If `novoatlas:lanczos` or `minecraft:lanczos` or `lanczos`, will use [Lánczos interpolated](https://mazzo.li/posts/lanczos.html) smoothing that produces better results than bilinear and bicubic for very large scaling values but has generally the same or much worse performance, depending on the size of the `window`. 
-  - `I` **window**: Optional positive 32-bit integer. Specifies the window size of the interpolation. Higher values may produce better, but very quickly increases CPU load. Defaults to `3`.
+  - `I` **window**: Optional positive 32-bit integer. Specifies the window size of the interpolation. Higher values may produce better, but very quickly increases CPU load. Defaults to `2`.
