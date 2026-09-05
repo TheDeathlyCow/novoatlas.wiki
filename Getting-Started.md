@@ -51,7 +51,7 @@ Once you have your map info, you will need to create or modify a dimension. The 
         "underground_density_function": "novoatlas:caves",
         "enable_carvers": true,
         "biome_source": {
-            "type": "novoatlas:color_map",
+            "type": "novoatlas:biome_cell_color_map",
             "map_info": "avila-example:avila",
             "default_biome": "minecraft:the_void"
         }
