@@ -57,6 +57,8 @@ This is a new registry in the folder `novoatlas/map_info`.
   - `"` **height_map**: The resource location of the height map to use, must be a black and white image in the registry `novoatlas/heightmap`. 
   - `"` **fluid_height_map**: Optional. The resource location of the fluid height map to use, must be a black and white image in the registry `novoatlas/heightmap`. If not specified, the world's regular sea level will be used.
   - `I` **starting_y**: Tells the game how high the lowest block in the heightmap should be. I.e., the elevation that a black pixel on the heightmap represents in-game.
+  - `[]` **center_offset**: An optional list of 2 floats that offsets the center position of the map. The units are in `[width, height]` respectively, NOT in blocks. Defaults to `[0, 0]`. 
+  - `"` **image_wrapping**: Optional enumerated string that specifies a mode for how to wrap the map image beyond the borders of the central image. Valid values are `clamp_to_edge`, `repeat`, and `mirrored_repeat`. Defaults to `clamp_to_edge`.
   - `{}` **surface_biomes**: A biome color provider containing information about the surface biomes. See below for format.
   - `{}` **cave_biomes**: An optional compound containing information about the cave biomes. If left empty, no cave biomes will generate.
     - `[]` **layers**: A list of [biome layer entries](#Biome-Layer-Entry-format) that describes what cave biomes to generate (roughly) at each y-level.
@@ -87,9 +89,10 @@ This is a new registry in the folder `novoatlas/map_info`.
 
 - `{}`: The root tag. 
   - `"` **map**: The resource location of the biome map to use, must be a colour image in the registry `novoatlas/biome_map`.
+  - `T/F` **strict**: Optional boolean. Whether to be strict in the mapping of colours to biomes. If true, then the default biome of the parent biome source will be used when a colour that is not defined in the **biomes** list is sampled in the map. Otherwise, the closest colour (based on RGB vector distance) is used instead. Defaults to `false`.
   - `[]` **biomes**: A list that maps colors in the biome map image to actual biomes. Each color may ONLY APPEAR ONCE in this list! List entries are of the following format:
     - `{}`: The root tag.
-      - `"` **biome**: The resource location of the biome this color maps to. 
+      - `"` **biome**: The resource location of the biome this color maps to.  
       - `I` `"`: An 8-bit RGB color value, may be either an integer or a string. If an unquoted integer, then must be a decimal representation of the RGB color value. If a quoted string, then it must be a `#`-prefixed RGB color hex code. More formally, this string must match the regular expression `#[0-9a-fA-F]{6}`. That means a string must be of the form `#XXXXXX` where `X` is a hexadecimal digit.
 
 
